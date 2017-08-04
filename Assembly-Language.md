@@ -10,3 +10,6 @@ Here is a list of resources for Assembly Language programming for the coco2.
 
 [LWTOOLS manual](http://lwtools.projects.l-w.ca/manual/manual.html) A HTML version of the LWTOOLS manual.
 
+[imgtool doc](http://docs.mamedev.org/tools/imgtool.html) imgtool is part of the mame distribution.  It is used to create coco2 disk images.
+
+
