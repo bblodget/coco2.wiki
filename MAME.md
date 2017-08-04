@@ -1,10 +1,15 @@
 # Steps to build from source on Ubuntu
 
-`
-    git clone git@github.com:mamedev/mame.git
-    cd mame
-    make REGENIE=1 TOOLS=1 -j5
-`
+```
+git clone git@github.com:mamedev/mame.git
+cd mame
+make REGENIE=1 TOOLS=1 -j5
+```
+The REGENIE option is kind of like "make clean" it make sure all the object files are regenerated.
+
+The "TOOLS" option makes sure all the tools like "imgtool" are built.
+
+The "mame64" executable and all the tools are built in the source directory.  I add this directory to my path in my .bashrc file.
 
 # Installing ROMs
 
