@@ -21,3 +21,5 @@ I created a new directory mame/roms and placed the roms in there.
 
 [archive.org](https://archive.org/details/MAME_0.185_ROMS_bios-devices) Has repositories of MAME roms.
 
+[imgtool doc](http://docs.mamedev.org/tools/imgtool.html) imgtool is part of the mame distribution.  It is used to create coco2 disk images.
+
