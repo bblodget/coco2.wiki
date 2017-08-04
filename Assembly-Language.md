@@ -1,4 +1,4 @@
-# Running an assembly language program on coco2
+# Running an assembly language program on coco2 under MAME
 
 Given an assembly langue program called "bubble_sort.asm" you can compile it into a binary called "sort.bin" with the lwtools
 
@@ -32,7 +32,7 @@ Now to run the SORT.BIN program type:
 
 `EXEC 4000`
 
-So the characters is is going to sort are
+So the characters it is going to sort are
 
 ```
 OK
