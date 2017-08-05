@@ -100,11 +100,17 @@ Here is a list of resources for Assembly Language programming for the coco2.
 
 [TRS-80 Color Computer Assembly Language Programming](http://os9projects.com/CD_Archive/TUTORIAL/COCO/COCOASSEMBLY/CoCoAssemblyLang_Color.pdf)  This book has a copyright of 1983 and was published by Radio Shack. It covers assembly language programming on the coco using the EDTASM+ program.
 
+[TRS-80 Assembly Language Subroutines](http://www.colorcomputerarchive.com/coco/Documents/Books/Assembly%20Language%20Subroutines%20(1982)(Prentice%20Hall)(pdf).pdf)
+
+[Assembly Language Programming for the TRS-80 COLOR COMPUTER](http://www.colorcomputerarchive.com/coco/Documents/Books/Assembly%20Language%20Programming%20for%20the%20Color%20Computer%20(1985)%20(Laurence%20A%20Tepolt).pdf)
+
 [LWTOOLS](http://lwtools.projects.l-w.ca/) The main website for the LWTOOLS.
 
 [LWTOOLS manual](http://lwtools.projects.l-w.ca/manual/manual.html) A HTML version of the LWTOOLS manual.
 
 [imgtool doc](http://docs.mamedev.org/tools/imgtool.html) imgtool is part of the mame distribution.  It is used to create coco2 disk images.
 
-[Disk Basic Commands](http://www.cs.unc.edu/~yakowenk/coco/text/diskbasic.html) Used to load a program into memory from disk.  
+[Disk Basic Commands](http://www.cs.unc.edu/~yakowenk/coco/text/diskbasic.html) Used to load a program into memory from disk. 
+
+[Color Computer Memory Map](http://www.colorcomputerarchive.com/coco/Documents/Books/ColorComputerMemoryMap.pdf) 
 
