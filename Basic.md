@@ -1,3 +1,9 @@
 # Resources
 
 [Getting started with extended color basic](http://www.colorcomputerarchive.com/coco/Documents/Manuals/Hardware/Getting%20Started%20With%20Extended%20Color%20Basic%20(Tandy).pdf) I have a hardcopy of this book
+
+[Color Basic (non-Extended) Summary](http://www.cs.unc.edu/~yakowenk/coco/text/basic.html)
+
+[Extended Color Basic Summary](http://www.cs.unc.edu/~yakowenk/coco/text/extendedbasic.html)
+
+[Disk Basic Commands](http://www.cs.unc.edu/~yakowenk/coco/text/diskbasic.html) Used to load a program into memory from disk.  
