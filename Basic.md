@@ -7,3 +7,5 @@
 [Extended Color Basic Summary](http://www.cs.unc.edu/~yakowenk/coco/text/extendedbasic.html)
 
 [Disk Basic Commands](http://www.cs.unc.edu/~yakowenk/coco/text/diskbasic.html) Used to load a program into memory from disk.  
+
+[Color Computer Disk Basic](http://www.trailingedge.com/trs80/CocoDiskRef.html) More info on disk basic, like how to copy from one disk to another!
