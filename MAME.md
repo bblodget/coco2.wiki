@@ -9,6 +9,8 @@ The REGENIE option is kind of like "make clean" it make sure all the object file
 
 The "TOOLS" option makes sure all the tools like "imgtool" are built.
 
+# MAME setup
+
 The "mame64" executable and all the tools are built in the source directory.  I add this directory to my path in my .bashrc file.
 
 I created a "roms" directory in my mame64 source directory. In my ~/.mame/mame.ini file I updated "rompath" to point at this directory.  I also set "natural" to 1.  This maps the keys from my laptop to the emulated coco2 better.
@@ -17,9 +19,7 @@ Running mame64 for the first time I went to Configure Options->General Inputs->U
 
 When you save the configuration it saves it in the "cfg" directory in a file called "default.cfg".  The "cfg" file is located in the directory where you started mame64.  So if you start mame64 from a different directory it will not have the configuration saved from the other directory.
 
-
 One other special key combo is Alt-Enter.  This will toggle between MAME in full screen and window mode.  It works in full and partial emulated modes.
-
 
 
 # Installing ROMs
