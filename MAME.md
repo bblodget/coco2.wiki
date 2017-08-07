@@ -19,6 +19,8 @@ Running mame64 for the first time I went to Configure Options->General Inputs->U
 
 When you save the configuration it saves it in the "cfg" directory in a file called "default.cfg".  The "cfg" file is located in the directory where you started mame64.  So if you start mame64 from a different directory it will not have the configuration saved from the other directory.
 
+I want to use the same cfg directory, no matter which directory I start mame64 in.  I updated my mame.ini file to set cfg_directory to be $HOME/.mame/cfg
+
 One other special key combo is Alt-Enter.  This will toggle between MAME in full screen and window mode.  It works in full and partial emulated modes.
 
 
