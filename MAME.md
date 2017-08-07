@@ -22,10 +22,6 @@ When you save the configuration it saves it in the "cfg" directory in a file cal
 One other special key combo is Alt-Enter.  This will toggle between MAME in full screen and window mode.  It works in full and partial emulated modes.
 
 
-# Installing ROMs
-
-I created a new directory mame/roms and placed the roms in there.
-
 # Resources
 
 [MAME compile](http://docs.mamedev.org/initialsetup/compilingmame.html) Instructions for compiling MAME from source.
