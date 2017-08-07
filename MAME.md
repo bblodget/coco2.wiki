@@ -23,3 +23,5 @@ I created a new directory mame/roms and placed the roms in there.
 
 [imgtool doc](http://docs.mamedev.org/tools/imgtool.html) imgtool is part of the mame distribution.  It is used to create coco2 disk images.
 
+[MAME command line options](http://easyemu.mameworld.info/mameguide/mameguide-options.html)
+
