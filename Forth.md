@@ -7,3 +7,5 @@
 [Fig Forth 6809](http://www.forth.org/fig-forth/fig-forth_6809.pdf)
 
 [Itsy Forth](https://github.com/kt97679/itsy-linux)
+
+[Color Forth Manual](http://www.colorcomputerarchive.com/coco/Documents/Manuals/Programming/ColorForth%20v1.0%20(Talbot%20Microsystems).pdf)
