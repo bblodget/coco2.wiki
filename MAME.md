@@ -23,6 +23,13 @@ I want to use the same cfg directory, no matter which directory I start mame64 i
 
 One other special key combo is Alt-Enter.  This will toggle between MAME in full screen and window mode.  It works in full and partial emulated modes.
 
+# Sample command line invocations
+
+```
+mame64 coco2 -skip_gameinfo -window -cart $CART_DIR/colorforth.ccc
+mame64 coco2 -skip_gameinfo -window -flop1 $DISK_DIR/DISK0.DSK
+mame64 coco2 -skip_gameinfo -window -debug -flop1 $DISK_DIR/DISK0.DSK
+```
 
 # Resources
 
