@@ -26,6 +26,7 @@ One other special key combo is Alt-Enter.  This will toggle between MAME in full
 # Sample command line invocations
 
 ```
+mame64 coco2 -skip_gameinfo -window -cass $CASS_DIR/bb_lowsr.wav
 mame64 coco2 -skip_gameinfo -window -cart $CART_DIR/colorforth.ccc
 mame64 coco2 -skip_gameinfo -window -flop1 $DISK_DIR/DISK0.DSK
 mame64 coco2 -skip_gameinfo -window -debug -flop1 $DISK_DIR/DISK0.DSK
